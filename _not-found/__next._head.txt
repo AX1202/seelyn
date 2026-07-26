@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[97367,["/seelyn/_next/static/chunks/0tyo1jjat44-c.js","/seelyn/_next/static/chunks/14mrh2-p_w84d.js"],"ViewportBoundary"]
+3:I[97367,["/seelyn/_next/static/chunks/0tyo1jjat44-c.js","/seelyn/_next/static/chunks/14mrh2-p_w84d.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+5:I[27201,["/seelyn/_next/static/chunks/0tyo1jjat44-c.js","/seelyn/_next/static/chunks/14mrh2-p_w84d.js"],"IconMark"]
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Seelyn｜本地视频语义分析与检索工具"}],["$","meta","1",{"name":"description","content":"Seelyn 是一款面向创作者与视频团队的本地素材管理工具。它可以理解视频内容、识别人声，并通过自然语言快速检索你需要的片段。"}],["$","link","2",{"rel":"icon","href":"/seelyn/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","$L5","3",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"CM7iGxJQETjBLWVq5O5Ey"}
